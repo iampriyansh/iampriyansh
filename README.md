@@ -6,7 +6,7 @@ I build mobile apps with Flutter and React Native and work on backend services w
 
 Based in Noida, India. Open to junior mobile and .NET developer roles and paid internships in India.
 
-[LinkedIn](https://www.linkedin.com/in/priyanshchaurasiya1105) · [Portfolio](https://priyanshportfolio-two.vercel.app) · [Repositories](https://github.com/iampriyansh)
+[LinkedIn](https://www.linkedin.com/in/priyanshchaurasiya1105) · [Portfolio](https://priyanshchaurasiya-portfolio.vercel.app) · [Repositories](https://github.com/iampriyansh)
 
 ## Featured projects
 
